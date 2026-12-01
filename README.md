@@ -4,7 +4,8 @@ Official code for **DiVE**, Conference on Robot Learning (CoRL) 2026.
 
 [Project page](https://lee-su-yun.github.io/DiVE/) &nbsp;·&nbsp;
 [Checkpoints](https://huggingface.co/leesuyun/DiVE) &nbsp;·&nbsp;
-Paper (coming soon)
+[Data](https://huggingface.co/datasets/leesuyun/DiVE-data) &nbsp;·&nbsp;
+[Paper](https://arxiv.org/abs/2611.36923)
 
 DiVE predicts two decomposed visibility maps from a partial observation — a **view-resolvable**
 map (`phi_view`, what a viewpoint change could reveal) and a **push-resolvable** map
@@ -210,6 +211,9 @@ output 17 = `[alpha, beta, sem_logits x15]`. YCB v3 uses classes 0-11, so evalua
   author    = {Lee, Suyun and Choi, Minsoo and Gong, Jihwan and Nam, Unghui and Bae, Minji and Shim, Byonghyo},
   booktitle = {Conference on Robot Learning (CoRL)},
   year      = {2026},
+  eprint    = {2611.36923},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
 }
 ```
 
